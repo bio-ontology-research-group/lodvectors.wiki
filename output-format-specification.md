@@ -2,14 +2,14 @@
     {
      "@context": "https://raw.githubusercontent.com/bio-ontology-research-group/lodvectors/master/lodvector.jsonld",
      "meta": {
-      "prov:wasGeneratedBy": "",
-      "prov:generatedAt": "",
+      "prov:wasGeneratedBy": "github uri",
+      "prov:generatedAt": "timestamp",
       "errors": [],
       "warnings": [],
-      "status": ["success","fail"],
-      "URLcalled": "http://..",
+      "URLcalled": "http://...",
+      "api-documentation": "path/to/smartapi.json",
      },
-     "result": {
+     "results": {
        ...
      }
     }
